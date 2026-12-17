@@ -1,0 +1,95 @@
+/* Hallmark · design tokens · palette: Deep Forest / Golden Hour / Terracotta Clay / Warm Sand */
+:root {
+  /* Palette (source swatches) */
+  --forest:     #0F3D3A;  /* Deep Forest */
+  --gold:       #F4B13B;  /* Golden Hour */
+  --terracotta: #E0745E;  /* Terracotta Clay */
+  --sand:       #F2E6D6;  /* Warm Sand */
+
+  /* Surfaces */
+  --color-paper:   var(--sand);
+  --color-paper-2: #EBDDC8;   /* cards on sand */
+  --color-paper-3: #E6D8C3;
+  --color-card:    #FBF6EE;   /* raised cards, inputs */
+  --color-rule:    #DCCDB6;
+  --color-rule-2:  #E6D8C3;
+
+  /* Text */
+  --color-ink:   var(--forest);
+  --color-ink-2: #2C4A47;
+  --color-muted: #4F6360;     /* 5.2:1 on sand */
+
+  /* Actions */
+  --color-accent:       var(--forest);
+  --color-accent-hover: #1A524E;
+  --color-accent-ink:   var(--sand);
+  --color-gold:         var(--gold);
+  --color-gold-hover:   #E89E1C;
+  --color-gold-edge:    #B07A16;
+
+  /* Terracotta: decorative at full strength; darker shades where it carries text (AA on sand) */
+  --color-terracotta:        var(--terracotta);
+  --color-terracotta-strong: #C04F38;  /* large display text, icons (3.9:1) */
+  --color-terracotta-text:   #A44A35;  /* small labels (4.7:1) */
+  --color-focus:             #C04F38;
+  --color-error:             #A3321F;
+
+  /* Dark surfaces */
+  --color-forest-2: #2B5A55;
+  --color-on-dark:  #D9E3DF;
+
+  /* Siteplan */
+  --map-bg:          #DDD1BD;
+  --map-boulevard:   #CDBFA8;
+  --map-lot:         #F6EFE4;
+  --map-lot-stroke:  #B5A68E;
+  --map-lot-text:    #56605B;
+  --map-hatch-bg:    #EDE3D3;
+  --map-hatch-line:  #B9A88E;
+  --map-river:       #B8CFC4;
+  --map-river-text:  #2F5D57;
+  --map-sutet:       #8E8170;
+
+  /* Fonts */
+  --font-display: "Newsreader", ui-serif, Georgia, serif;
+  --font-body:    "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+
+  /* Spacing — 4pt scale */
+  --space-3xs: 0.125rem;
+  --space-2xs: 0.25rem;
+  --space-xs:  0.5rem;
+  --space-sm:  0.75rem;
+  --space-md:  1rem;
+  --space-lg:  1.5rem;
+  --space-xl:  2.5rem;
+  --space-2xl: 4rem;
+  --space-3xl: 6rem;
+
+  /* Type scale */
+  --text-xs:   0.6875rem;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-md:   1.25rem;
+  --text-lg:   1.5rem;
+  --text-xl:   2rem;
+  --text-2xl:  2.5rem;
+  --text-display: clamp(2.375rem, 4.2vw + 1rem, 4rem);
+
+  /* Motion */
+  --ease-out:    cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:     cubic-bezier(0.7, 0, 0.84, 0);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
+  --dur-long:  420ms;
+
+  /* Radius */
+  --radius-card:  18px;
+  --radius-tile:  20px;
+  --radius-input: 12px;
+  --radius-pill:  999px;
+
+  /* Z-index */
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-toast:  500;
+}
